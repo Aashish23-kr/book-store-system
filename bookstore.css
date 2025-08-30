@@ -1,0 +1,437 @@
+/*=================NAV=================*/
+.navbar a {
+  color: lightgreen;
+  font-weight: bold;
+}
+
+
+/* ================= CAROUSEL ================= */
+#carouselExampleCaptions .carousel-item img {
+  height: 400px;       /* Fixed height */
+  object-fit: cover;   /* Makes image cover nicely */
+}
+
+/* ================= SPACING ================= */
+.space {
+  height: 10px;
+  background-color:;
+}
+
+.space3 {
+  height: 50px;
+}
+
+.space4 {
+  height: 20px;
+  font-size: 40px;
+  font-weight: 500;
+  font-family: cursive;
+  text-align: center;
+  background-color: ;
+  
+}
+
+/* ================= ROW (custom padding) ================= */
+.custom-row {
+  padding-left: 200px;
+  padding-right: 200px;
+  padding-top: 50px;
+}
+
+/* ================= BACKGROUND DIV ================= */
+.bg-div {
+  width: 100%;
+  height: 400px;
+  background-image: url("https://m.media-amazon.com/images/S/al-eu-726f4d26-7fdb/ba3ba3f0-199d-4a5d-946f-5b0017009837._CR0,0,1200,628_SX810_CB1169409_QL70_.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+}
+
+/* ================= CARDS ================= */
+
+
+
+    .menu {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 2rem;
+      padding: 2rem;
+    }
+
+    .card {
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2);
+    }
+
+    .card img {
+      height: 250px;
+      object-fit: cover;
+    }
+
+    .card-title {
+      font-size: 1.25rem;
+      font-weight: 600;
+      color: #2c3e50;
+    }
+
+    .card-text {
+      font-size: 0.95rem;
+      color: #555;
+    }
+
+    .list-group-item {
+      background-color:  !important;
+      font-weight: bold;
+      color: darkolivegreen;
+      border: none;
+      font-size: 1.1rem;
+    }
+
+    .card-body .btn {
+      border-radius: 5px;
+      padding: 8px 18px;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.3s ease;
+      background-color: yellow ;
+    }
+
+    .btn-cart {
+      background-color: #ff6b6b;
+      color: white;
+    }
+
+    .btn-cart:hover {
+      background-color: #ff4c4c;
+      color: white;
+    }
+
+    .btn-details {
+      background-color: #4dabf7;
+      color: white;
+    }
+
+    .btn-details:hover {
+      background-color: #1a73e8;
+      color: white;
+    }
+
+    .btn-cart {
+  background-color: #ff6b6b;
+  color: white;
+  border-radius: 25px;
+  padding: 8px 18px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.btn-cart:hover {
+  background-color: #ff4c4c;
+  color: white;
+}
+
+.btn-details {
+  background-color: #4dabf7;
+  color: white;
+  border-radius: 25px;
+  padding: 8px 18px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.btn-details:hover {
+  background-color: #1a73e8;
+  color: white;
+}
+
+
+/* ================= VIDEO ================= */
+.video-div {
+  align-items: center;
+  height: 400px;
+  width: 100%;
+  background-color: ;
+  text-align: center;
+  padding-top: 20px;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+  .menu {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .card {
+    max-width: 90%; 
+  }
+
+  .poet-container {
+    padding: 20px;
+  }
+
+  .poet-container h2 {
+    font-size: 1.2rem;
+  }
+
+  .poet-container img {
+    width: 120px;
+    height: 120px;
+  }
+}
+
+/* ================= BUTTONS ================= */
+button {
+  background-color: blueviolet;
+  position: fixed;
+}
+
+/* ================= POETS CONTAINER ================= */
+.poet-container {
+  background-color: gray;
+  border-radius: 10px;
+  padding: 30px;
+}
+
+/* Image styling */
+.poet-container img {
+  object-fit: cover;
+  border: 4px solid #eae1e1;  
+  box-shadow: 0 4px 8px rgba(0,0,0,0.9);
+  transition: transform 0.3s ease-in-out;
+}
+
+.poet-container h2 {
+  font-size: 1.4rem;
+  font-weight: 600;
+  margin-top: 15px;
+  color: #222;
+}
+
+.poet-container p {
+  color: #f9f9f9;
+}
+
+.poet-container .btn {
+  border-radius: 25px;
+  padding: 8px 20px;
+  transition: background 0.3s ease;
+}
+
+.poet-container .btn:hover {
+  background: #333;
+  color: #fff;
+}
+
+/* ================= REVIEW SECTION ================= */
+.reviewsection {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 30px;
+  background-color: ; /* optional background */
+}
+
+.Rbox {
+  background-color: lightgreen;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  width: 300px; /* fixed width for desktop */
+  flex: 1 1 300px; /* grow/shrink while maintaining base width */
+  box-sizing: border-box;
+  text-align: center;
+  transition: transform 0.3s;
+}
+
+.Rbox:hover {
+  transform: translateY(-5px);
+}
+
+
+@media (max-width: 768px) {
+  .reviewsection {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .Rbox {
+    width: 90%;
+  }
+}
+
+
+/*=============ABOUT US==========*/
+.py-3 {
+  background-color: ;
+  border: 4px solid darkgreen;
+  
+}
+
+
+html {
+  scroll-behavior: smooth;
+}
+
+
+/*=======CONTACT========*/
+
+.py-5{
+  background-color:;
+}
+
+/*=======VIDEO========*/
+
+#carouselExample {
+  height: 400px;
+  margin: 0 30px; /* adds horizontal space on both sides */
+  overflow: hidden;
+}
+
+#carouselExample .carousel-inner,
+#carouselExample .carousel-item,
+#carouselExample video {
+  height: 100%;
+}
+
+#carouselExample video {
+  object-fit: cover; /* Ensures the video fills the area without distortion */
+   width:100%;
+}
+
+
+/* Allow clicks inside the video */
+#carouselExample video {
+  pointer-events: auto;
+}
+
+/* Prevent the carousel overlay from blocking video controls */
+.carousel-control-prev,
+.carousel-control-next {
+  pointer-events: none;
+}
+
+.carousel-control-prev span,
+.carousel-control-next span {
+  pointer-events: auto; /* make arrows clickable again */
+}
+
+
+
+
+ .custom {
+      display: flex;
+      justify-content: center;  
+      align-items: center;      
+      position: relative;       
+      width: 100%;
+      height: 400px;
+      
+      background-color: ;
+     
+    }
+
+    .sub-custom {
+      position: absolute;
+      left: 0;
+      top: 0;
+      bottom: 0;
+      width: 300px; /* adjust size */
+      background-color: darkgreen;
+      margin-left: 50px;
+      height: 80%;
+      margin-top: 20px;
+      background-image: url(./cutom\ photo.jpg);
+      background-size: cover;   /* makes image cover entire div */
+      background-position: center; /* keeps image centered */
+      background-repeat: no-repeat;
+      box-shadow: 0 2px 8px blue;
+      
+    }
+
+    .custom button {
+      padding: 10px 20px;
+      font-size: 16px;
+      cursor: pointer;
+      background-color: lavender;
+      border-radius: 20px;
+    }
+
+    .center-content {
+      display: flex;
+      flex-direction: column; 
+      align-items: center;
+      text-align: center;
+      gap: 15px; 
+
+    }
+
+    .center-content h2 {
+      font-size: 20px;
+      font-weight: bold;
+      margin: 0;
+      font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+      text-shadow: 2px 2px 5px rgba(0,0,0,0.5);
+    }
+
+    .center-content button {
+      padding: 10px 20px;
+      font-size: 16px;
+      cursor: pointer;
+      
+    }
+
+/*=========SCROLL=======*/
+
+#myBtn {
+  display: none; /* Hidden by default */
+  position: fixed; /* Fixed/sticky position */
+  bottom: 20px; /* Place the button at the bottom of the page */
+  right: 30px; /* Place the button 30px from the right */
+  z-index: 99; /* Make sure it does not overlap */
+  border: none; /* Remove borders */
+  outline: none; /* Remove outline */
+  background-color: red; /* Set a background color */
+  color: white; /* Text color */
+  cursor: pointer; /* Add a mouse pointer on hover */
+  padding: 15px; /* Some padding */
+  border-radius: 10px; /* Rounded corners */
+  font-size: 18px; /* Increase font size */
+}
+
+#myBtn:hover {
+  background-color: blue; /* Add a dark-grey background on hover */
+}
+
+
+/*=================login===================*/
+
+
+:root {
+  --bg-color: #ffffff;
+  --text-color: #000000;
+  --nav-color: #4A9782;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.navbar {
+  background-color: var(--nav-color) !important;
+}
